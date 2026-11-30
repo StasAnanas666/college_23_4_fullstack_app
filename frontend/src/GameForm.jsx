@@ -20,7 +20,7 @@ const GameForm = ({ games, setGames }) => {
     };
 
     return (
-        <form onSubmit={handleSubmit}>
+        <form onSubmit={handleSubmit} className="sticky-top">
             <div className="form-group my-2">
                 <label htmlFor="title" className="form-label">
                     Название:{" "}
